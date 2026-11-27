@@ -36,7 +36,7 @@
 The scoring and the role-play are kept apart:
 
 - **[Levanto Sage 2](https://levanto.ai)** does the structured work: guards, scene, state, objectives, competency scores and evidence.
-- An **[OpenRouter](https://openrouter.ai)** model plays the counterparts and writes the final feedback text. It never sees the scores, and it never changes them.
+- An **LLM** model plays the counterparts and writes the final feedback text. It never sees the scores, and it never changes them.
 
 > [!NOTE]
 > Training Agent is a prototype. Profiles have no login, and anyone can switch profiles. Use it for prototypes and demos only, not with real employee data. See [SECURITY.md](SECURITY.md).
