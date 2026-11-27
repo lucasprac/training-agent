@@ -36,7 +36,7 @@
 A avaliação e a encenação ficam separadas:
 
 - O **[Levanto Sage 2](https://levanto.ai)** faz o trabalho estruturado: proteções, cena, estado, objetivos, notas de competência e evidências.
-- Um modelo do **[OpenRouter](https://openrouter.ai)** interpreta os interlocutores e escreve o feedback final. Ele nunca vê as notas e nunca as altera.
+- Um modelo de **LLM** interpreta os interlocutores e escreve o feedback final. Ele nunca vê as notas e nunca as altera.
 
 > [!NOTE]
 > O Training Agent é um protótipo. Os perfis não têm login, e qualquer pessoa pode trocar de perfil. Use só em protótipos e demonstrações, não com dados reais de colaboradores. Veja [SECURITY.md](SECURITY.md).
